@@ -13,14 +13,14 @@ Based on Ride the Cyclone is a 2009 musical with music, lyrics and book by Jacob
 The story revolves around members of the St. Cassian High School chamber choir of Uranium City, Saskatchewan, who have perished on a faulty roller coaster called The Cyclone. Each tells their story, in song form, to win the reward from a fortune teller machine: the chance to return to life.
 
 ## Features
-* **Explore the Town:** Navigate from your bedroom, through the house, out to Nuclear Ave, and into the local shops and mall because this is a sandbox
-* **Character Interactions & Affection System:** Build relationships with a dope cast including Constance Blackwood, Noel Gruber, Mischa Bachinski, Ricky Potts, Jane Doe, and Ocean O'Connell Rosenberg.
-* **Study & Skills:** Read books from your bookshelf to level up your stats (Literature, History, Physics, Music).
-* **Inventory & Economy:** Earn money, buy snacks, clothes, gifts adn ecetera at the Mega Shopping Mall!
+* You can navigate from your bedroom, through the house, out to Nuclear Ave, and into the local shops and mall because this is a sandbox
+* You can do and get relationships with a dope cast including Constance Blackwood, Noel Gruber, Mischa Bachinski, Ricky Potts, Jane Doe, and Ocean O'Connell Rosenberg.
+* You can read books from your bookshelf to level up your stats (Literature, History, Physics, Music).
+* You can earn money, buy snacks, clothes, gifts adn ecetera at the Mega Shopping Mall!
 
 ## How to Play
 You can play it live with GitHub Pages!
 Right here! -> https://nasvyni.github.io/Romance.The.Cyclone/
 
 ## Built With
-- [Twine](https://twinery.org/) (Harlowe story format)
+- [Twine](https://twinery.org/) (SugarCube 2.37.3 story format)
